@@ -1,0 +1,20 @@
+# Downloaded CLI tools
+tools/*.exe
+
+# Unreal Engine / Plugin build artifacts
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/Build/
+
+# IDE / OS files
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+Thumbs.db
+.DS_Store
